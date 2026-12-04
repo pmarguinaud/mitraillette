@@ -318,6 +318,7 @@ function seteccodes
   if [ "x$lib" = "x" ]
   then
     echo "seteccodes: no libeccodes.so in the RPATH of $1" 1>&2
+    echo "Command exited with non-zero status"
     exit 1
   fi
   local prefix=$(dirname $lib)
